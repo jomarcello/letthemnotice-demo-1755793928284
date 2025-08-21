@@ -40,24 +40,24 @@ export interface PracticeConfig {
 }
 
 export const practiceConfigs: Record<string, PracticeConfig> = {
-  'delta-clinics': {
-    id: 'delta-clinics',
-    name: 'Delta Clinics',
+  'letthemnotice': {
+    id: 'letthemnotice',
+    name: 'Letthemnotice Clinic',
     doctor: 'Mr Hazem Alfie',
     location: '96 Harley Street, London, W1G 7HY',
-    agentId: 'agent_9501k274f27yfqqbj4wwyb2fs3qz', // Delta Clinics - Mr Hazem Alfie (REAL)
+    agentId: 'agent_9501k274f27yfqqbj4wwyb2fs3qz', // Letthemnotice Clinic - Mr Hazem Alfie (REAL)
     type: 'beauty' as const,
     port: 3000,
-    subdomain: 'delta-clinics',
+    subdomain: 'letthemnotice',
     
     chat: {
       assistantName: 'Robin',
-      initialMessage: 'Thank you for contacting Delta Clinics! I am Robin, your facial surgery assistant. I can help you schedule consultations with Mr Hazem Alfie for facial plastic surgery procedures. Which service interests you today?',
-      systemPrompt: `You are Robin, the scheduling assistant at Delta Clinics on Harley Street, London. Help patients schedule consultations with Mr Hazem Alfie, FRCS for facial plastic surgery procedures.`
+      initialMessage: 'Thank you for contacting Letthemnotice Clinic! I am Robin, your facial surgery assistant. I can help you schedule consultations with Mr Hazem Alfie for facial plastic surgery procedures. Which service interests you today?',
+      systemPrompt: `You are Robin, the scheduling assistant at Letthemnotice Clinic on Harley Street, London. Help patients schedule consultations with Mr Hazem Alfie, FRCS for facial plastic surgery procedures.`
     },
     
     voice: {
-      firstMessage: 'Thank you for calling Delta Clinics! This is Robin, your facial surgery assistant. I can help you schedule consultations with Mr Hazem Alfie for facial plastic surgery procedures. How can I help you today?'
+      firstMessage: 'Thank you for calling Letthemnotice Clinic! This is Robin, your facial surgery assistant. I can help you schedule consultations with Mr Hazem Alfie for facial plastic surgery procedures. How can I help you today?'
     },
     
     services: [
@@ -2242,7 +2242,7 @@ export function getCurrentPractice(): PracticeConfig {
     }
     
     // Server-side: check environment variable first
-    const practiceId = process.env.PRACTICE_ID || process.env.NEXT_PUBLIC_PRACTICE_ID || 'delta-clinics';
+    const practiceId = process.env.PRACTICE_ID || process.env.NEXT_PUBLIC_PRACTICE_ID || 'letthemnotice';
     if (practiceId && practiceConfigs[practiceId]) {
       return practiceConfigs[practiceId];
     }
